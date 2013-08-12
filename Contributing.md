@@ -28,4 +28,12 @@ At this point, all projects will fail to compile, since we have not declared a T
 
 The target platform is being provisioned and your project will soon compile.
 
-### 
+### Launching the connector
+
+After making your changes in Eclipse, you probably want to test them out. To do that, create a new launch configuration of type _Eclipse Application_. In the _Plug-ins_ tab, choose to launch with plug-ins selected below only. Enable the following plug-ins
+
+* (Workspace) com.itsolut.mantis.core
+* (Workspace) com.itsolut.mantis.ui
+* (Target Platform) org.eclipse.ui.ide.application
+
+and then press 'Add Required Plug-ins' . Save and launch.
