@@ -24,7 +24,7 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
 * Build update site jars
     * The jars should be signed: `mvn clean package -Djarsigner.alias=... -Djarsigner.storepass=... -Djarsigner.keypass=...`.
         * For now, the jars should be signed using Java 6 only ; See https://bugs.eclipse.org/bugs/show_bug.cgi?id=380779 and http://jira.codehaus.org/browse/MJARSIGNER-21 for more details.
-    * If you need code signing certificates, [https://www.certum.eu/certum/cert,offer_java_code_signing.xml]( Certum) offers free code signing certificates for Open Source developers. See [Installing the code signing certificate](#installing-the-code-signing-certificate) for technical details.
+    * If you need code signing certificates, [https://www.certum.eu/certum/cert,offer_java_code_signing.xml]( Certum) offers free code signing certificates for Open Source developers. See [Installing the code signing certificate](Developer's-corner#installing-the-code-signing-certificate) for technical details.
     * The release notes are saved in multiple formats in `com.itsolut.mantis-feature/target/release-notes`
 * Tag projects in git;
     * The tag format should be `mylyn-mantis-$VERSION`
