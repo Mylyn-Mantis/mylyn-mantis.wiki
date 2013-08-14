@@ -10,14 +10,12 @@ Requirements:
 
 The plugin integrates with the time tracking facilities offered by the core Mantis product as of version 1.2 . There is no integration with other timetracking plugins .
 
-
 Time tracking is performed by the 'Track time' action at the bottom of the task editor page
 
-[[images/Time-tracking-action.png]]
-
+![ ](images/Time-tracking-action.png)
 A summary of the time tracked is present in the attributes section of the task editor page
 
-[[images/Time-tracking-field.png]]
+![ ](images/Time-tracking-field.png)
 
 # Troubleshooting
 
@@ -62,7 +60,7 @@ If you are using a Hosted Apps instance of MantisBT on Sourceforge.Net, please b
 
 ### Empty attributes in task editor
 
-[[images/Mylyn-mantis-empty-attributes.png]]
+![ ](images/Mylyn-mantis-empty-attributes.png)
 
 If you can successfully validate the repository and synchronize queries, but attributes come up empty in the task editor, you might be affected by a MantisBT bug reported against version 1.2.4: [mc_enum_api does not object user language preferences](http://www.mantisbt.org/bugs/view.php?id=12615). It only affects users whose language setting is different from that of the repository. There are two possibilities:
 
@@ -76,7 +74,7 @@ You should also find error log entries similar to:
 
 ### Downloading attachments fails
 
-[[images/Mylyn-mantis-apply-patch-fails.png]]
+![ ](images/Mylyn-mantis-apply-patch-fails.png)
 
 MantisBT versions prior to 1.2.4 were incorrectly looking up attachments, and in some cases attachment download failed( [mc_issue_attachment_get does not use the path for the file](http://www.mantisbt.org/bugs/view.php?id=12540) ). Please upgrade to MantisBT 1.2.4 or newer.
 
@@ -96,8 +94,8 @@ Should you need to verify the behaviour of the SOAP UI in detail, a recommended 
 
 * Download and install [Soap UI](http://soapui.org);
 * Create a project for your Mantis installation. The WSDL file should be http://your/install/mantis/api/soap/mantisconnect.php?wsdl
-[[images/New-soap-ui-project.png]]
+![ ](images/New-soap-ui-project.png)
 * After the sample requests are generated, run a `mc_version_get` call, to validate that the basic SOAP UI functions work
-[[images/Mc-version-get-correct.png]]
+![ ](images/Mc-version-get-correct.png)
 * If that works, run a `mc_projects_get_user_accesible`, to see the projects your user has access to.
-[[images/Mc-project-get-user-accesible.png]]
+![ ](images/Mc-project-get-user-accesible.png)
