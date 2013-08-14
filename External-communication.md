@@ -17,8 +17,7 @@ Supported features include:
 
 ### Eclipse Marketplace widget
 
-<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=403" class="drag">
-<img src="http://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png"></a>
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=403" class="drag"><img src="http://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png"></a>
 
 ### Screenshots
 
