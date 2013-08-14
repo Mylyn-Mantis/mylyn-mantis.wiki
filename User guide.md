@@ -13,6 +13,7 @@ The plugin integrates with the time tracking facilities offered by the core Mant
 Time tracking is performed by the 'Track time' action at the bottom of the task editor page
 
 ![ ](images/Time-tracking-action.png)
+
 A summary of the time tracked is present in the attributes section of the task editor page
 
 ![ ](images/Time-tracking-field.png)
