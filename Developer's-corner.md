@@ -38,10 +38,6 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
     * Remove sticky from previous release announcement;
     * Should be a sticky post in the [users forum](http://www.mantisbt.org/forums/viewforum.php?f=14);
 * [announce release](https://sourceforge.net/news/submit.php?group_id=189858) on sf.net;
-* update wiki front page;
-    * Move the previous version to the [Release history](https://sourceforge.net/apps/mediawiki/mylyn-mantis/index.php?title=Release_History) page;
-    * Put the current version version in place of the previous one;
-    * Update requirements if needed;
 * Mark the version in [Mantis issue tracker](http://www.mantisbt.org/bugs/view_all_bug_page.php?project_id=20) as released; 
     * If the release date is incorrect, set it to today.
     * Close all tasks resolved in this version.
