@@ -46,6 +46,7 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
     * If the release date is incorrect, set it to today.
     * Close all tasks resolved in this version.
 * Post on [freshmeat.net](http://freshmeat.net/projects/mylyn-mantis-repository-connector/releases/new ) ( rombert );
+* Update [Eclipse Marketplace listing](https://marketplace.eclipse.org/content/mylyn-mantis-connector/edit)
 * Post on dzone.com , for noteworthy changes,( blog post ideally );
 * Tweet with dzone or blog link, include #mylyn #mantisbt ;
 * Increment version locally using  `./set-version.sh X.Y.Z-SNASPHOT`;
