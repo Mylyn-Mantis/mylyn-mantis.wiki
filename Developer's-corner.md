@@ -41,7 +41,6 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
 * Mark the version in [Mantis issue tracker](http://www.mantisbt.org/bugs/view_all_bug_page.php?project_id=20) as released; 
     * If the release date is incorrect, set it to today.
     * Close all tasks resolved in this version.
-* Post on [freshmeat.net](http://freshmeat.net/projects/mylyn-mantis-repository-connector/releases/new ) ( rombert );
 * Update [Eclipse Marketplace listing](https://marketplace.eclipse.org/content/mylyn-mantis-connector/edit)
 * Post on dzone.com , for noteworthy changes,( blog post ideally );
 * Tweet with dzone or blog link, include #mylyn #mantisbt ;
