@@ -5,7 +5,7 @@ Various development-related pieces of information
 When a new methods are added to the MantisBT SOAP API or when other compatible changes are made the Axis stubs must be regenerated to take advantage of those changes. The steps which must be performed are:
 
 * Update the mantisbt.soap.version property in com.itsolut.mantis.core/pom.xml to the desired version
-* Execute mvn -Prefresh-soap-stubs -pl com.itsolut.mantis.core dependency:copy
+* In the com.itsolut.mantis.core module, execute {{mvn -Dtycho.mode=maven -Prefresh-soap-stubs  dependency:copy}}
 * Commit the changes 
 
 ## Code analysis
