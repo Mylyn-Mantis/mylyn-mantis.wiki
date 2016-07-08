@@ -53,6 +53,14 @@ it will report not only errors, but also warnings. These warnings will also be s
 
 Now all errors will be reported, but warnings will be excluded.
 
+### Unsupported versions
+
+If you're using a very recent MantisBT version then the connector may not yet be updated to recognize it. One such error message is
+
+        Failed validating connection to the task repository : Unknown version 2.0.0-beta.1-dev .
+
+First of all, try updating to the latest version of the connector. If that does not solve the problem, raise a bug on the issue tracker.
+
 ## SourceForge.Net Hosted Apps
 
 If you are using a Hosted Apps instance of MantisBT on Sourceforge.Net, please be aware that SOAP access is not available. Consider CC-ing yourself to the [Trac ticket related to the MantisBT SOAP API issue](https://sourceforge.net/apps/trac/sourceforge/ticket/1336) for getting notified when this will be fixed.
