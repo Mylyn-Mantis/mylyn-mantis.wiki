@@ -37,7 +37,7 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
 * announce release on forums;
     * Remove sticky from previous release announcement;
     * Should be a sticky post in the [users forum](http://www.mantisbt.org/forums/viewforum.php?f=14);
-* [announce release](https://sourceforge.net/news/submit.php?group_id=189858) on sf.net;
+* [announce release](https://sourceforge.net/p/mylyn-mantis/news/) on sf.net;
 * Mark the version in [Mantis issue tracker](http://www.mantisbt.org/bugs/view_all_bug_page.php?project_id=20) as released; 
     * If the release date is incorrect, set it to today.
     * Close all tasks resolved in this version.
