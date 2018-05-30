@@ -21,15 +21,12 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
 * Build release notes
     * Update the `com.itsolut.mantis-feature/src/changes/changes.xml` file for the latest release
     * Commit and push the changes
-* Build update site jars
-    * The jars should be signed: `mvn clean package -Djarsigner.alias=... -Djarsigner.storepass=... -Djarsigner.keypass=...`.
-        * For now, the jars should be signed using Java 6 only ; See https://bugs.eclipse.org/bugs/show_bug.cgi?id=380779 and http://jira.codehaus.org/browse/MJARSIGNER-21 for more details.
-    * If you need code signing certificates, [https://www.certum.eu/certum/cert,offer_java_code_signing.xml]( Certum) offers free code signing certificates for Open Source developers. See [Installing the code signing certificate](Developer's-corner#installing-the-code-signing-certificate) for technical details.
+* Build update site jar using `mvn clean package`
     * The release notes are saved in multiple formats in `com.itsolut.mantis-feature/target/release-notes`
 * Tag projects in git;
     * The tag format should be `mylyn-mantis-$VERSION`
 * Upload update site jars to the main update site;
-    * a lftp script is found in `com.itsolut.mantis-site/upload-to-main-site.lftp`. It hardcodes the username, but you can adjust it.
+    * a lftp script is found in `com.itsolut.mantis-site/upload-to-main-site.lftp`. It hardcodes the username, but you can adjust it. See the [SourceForge.net SFTP docs](https://sourceforge.net/p/forge/documentation/SFTP/) for more details.
 * Upload `com.itsolut.mantis-site/target/site_assembly.zip` on [sf.net](https://sourceforge.net/projects/mylyn-mantis/files/Mylyn-Mantis%20connector/);
     * The file name should be `mylyn-mantis-$VERSION.zip`
     * Update the text release notes as README.
@@ -46,33 +43,3 @@ In the below document, $VERSION refers to the simple version, that is X.Y.Z , no
 * Tweet with dzone or blog link, include #mylyn #mantisbt ;
 * Increment version locally using  `./set-version.sh X.Y.Z-SNASPHOT`;
 * Commit and push incremented version to git;
-
-## Installing the code signing certificate
-
-At one time the first option was successful, but now the second one works. I'm keeping both , for reference.
-
-### Binary certificate
-* download the binary certificate from Certum
-* install the certificate : `keytool -trustcacerts -importcert -file $CERTIFICATE -alias mylyn-mantis -keystore keystore.jks`
-
-### Firefox install
-
-Note: the instructions assume the default keystore at ~/.keystore . To use a different keystore pass the -keystore argument to all commands.
-
-* install the certificate from Certum straight into Firefox
-* 'Export all' the certificate and remember your password
-* Import the Certum CA certificate from http://www.certum.pl/keys/ca.crt using keytool -importcert -file CA.cer -alias certum_ca
-* Import the Certum code signing certificate from http://www.certum.pl/certum/cert,certyfikaty_zaswiadczenia_klucze.xml#codeCa using keytool -importcert -file csca.cer -alias csca
-* Import the certificate into a new keystore using keytool -importkeystore -srckeystore $SRC_KEYSTORE_FILE  -srcstoretype PKCS12 -deststoretype JKS
-* (Optional) Rename the certificate using keytool -changealias -alias $OLD_NAME -destalias mylyn-mantis
-
-
-To validate the installation use the following commands
-
-    mkdir test
-    cd test
-    jar cf test.jar .
-    jarsigner test.jar $KEY_ALIAS
-    jarsigner -verify test.jar
-
-The output should simply be 'jar verified.'.
